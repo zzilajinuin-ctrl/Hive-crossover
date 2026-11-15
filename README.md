@@ -1,2 +1,0 @@
-# Hive-crossover
-Guild invite
